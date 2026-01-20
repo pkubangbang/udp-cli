@@ -1,0 +1,24 @@
+{
+  "name": "@pkubangbang/udp-cli",
+  "version": "1.0.0",
+  "description": "A UDP CLI tool for sending, listening, and polling UDP packets",
+  "main": "index.js",
+  "bin": {
+    "udp-cli": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "udp",
+    "cli",
+    "network",
+    "tool"
+  ],
+  "author": "pkubangbang",
+  "license": "MIT",
+  "preferGlobal": true,
+  "dependencies": {
+    "yargs": "^17.7.2"
+  }
+}
